@@ -1,0 +1,84 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "email": "alice.johnson@example.com",
+      "role": "admin",
+      "department": "Engineering",
+      "active": true
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "email": "bob.smith@example.com",
+      "role": "developer",
+      "department": "Engineering",
+      "active": true
+    },
+    {
+      "id": 3,
+      "name": "Carol Williams",
+      "email": "carol.williams@example.com",
+      "role": "manager",
+      "department": "Operations",
+      "active": false
+    },
+    {
+      "id": 4,
+      "name": "David Brown",
+      "email": "david.brown@example.com",
+      "role": "developer",
+      "department": "Engineering",
+      "active": true
+    },
+    {
+      "id": 5,
+      "name": "Eva Davis",
+      "email": "eva.davis@example.com",
+      "role": "designer",
+      "department": "Product",
+      "active": true
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-001",
+      "name": "Website Redesign",
+      "status": "in-progress",
+      "priority": "high",
+      "startDate": "2024-01-15",
+      "dueDate": "2024-06-30",
+      "assignees": [1, 2, 5]
+    },
+    {
+      "id": "proj-002",
+      "name": "API Migration",
+      "status": "completed",
+      "priority": "high",
+      "startDate": "2023-11-01",
+      "dueDate": "2024-01-15",
+      "assignees": [1, 2, 4]
+    },
+    {
+      "id": "proj-003",
+      "name": "Mobile App",
+      "status": "planning",
+      "priority": "medium",
+      "startDate": "2024-03-01",
+      "dueDate": "2024-09-30",
+      "assignees": [2, 5]
+    }
+  ],
+  "config": {
+    "appName": "TaskManager Pro",
+    "version": "2.0.0",
+    "environment": "production",
+    "features": {
+      "notifications": true,
+      "analytics": true,
+      "darkMode": true,
+      "multiLanguage": false
+    }
+  }
+}
